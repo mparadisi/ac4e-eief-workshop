@@ -10,6 +10,9 @@ not the whole brief.
 | [`goals/ck-robustness-checks.md`](goals/ck-robustness-checks.md) | The script prints the main DiD and two robustness versions (ask for the to-do list only) |
 | [`goals/ck-parallel-trends-figure.md`](goals/ck-parallel-trends-figure.md) | A figure shows NJ and PA mean employment in both waves |
 
+Before starting a brief, read the [toy dataset README](../card-krueger-toy/README.md)
+to see how the synthetic panel is organized.
+
 ## How to set a goal in each tool
 
 **Claude Code and Codex** have a `/goal` command. The agent keeps working until the
